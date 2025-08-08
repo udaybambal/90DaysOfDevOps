@@ -37,3 +37,8 @@ https://bit.ly/devops-batch-2
  <a href = "https://github.com/LondheShubham153/90DaysOfDevOps/graphs/contributors">
    <img src = "https://contrib.rocks/image?repo=LondheShubham153/90DaysOfDevOps"/>
  </a>
+
+---
+
+Quick Demo: Spider Web (Radar) Map
+- Open `2023/day90/spider_web_map.html` in your browser to view and edit the interactive chart.
